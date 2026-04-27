@@ -1,0 +1,23 @@
+{
+  "projectId": "93cba0ca-f02e-4d78-8cba-a527cd3d0287",
+  "niche": "fabbro",
+  "city": "Milano",
+  "services": [
+    "apertura-porte",
+    "cambio-serrature"
+  ],
+  "zones": [
+    "centro",
+    "periferia"
+  ],
+  "avatar": "standard",
+  "factoryApi": "https://factory-core.soliwkr.workers.dev",
+  "slug": "smoke-test-final",
+  "domain": null,
+  "gmbPlaceId": null,
+  "ga4MeasurementId": null,
+  "businessName": null,
+  "phone": null,
+  "address": null,
+  "geo": null
+}
